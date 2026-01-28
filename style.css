@@ -1,0 +1,82 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,
+body {
+     height: 100%;
+     width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background: linear-gradient(130deg,rgb(79, 77, 77),rgb(168, 168, 243));
+    width: 250px;
+    border-radius: 15px;
+    padding: 20px;
+    position: absolute;
+}
+
+.card div{
+    position: relative;
+    overflow: hidden;
+}
+
+.card img{
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.card h2{
+    font-size: 18px;
+}
+
+
+#love{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 40px;
+    opacity: 0;
+
+    background-image: url(https://imgs.search.brave.com/iqcmxpzz98TG8vVzVjv2kV2-aLNxuatwYCHA9mzbop0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9hYnN0cmFjdC1i/bHVycmVkLWJyaWdo/dC13YXJtLWNvbG9y/cy1ncmFkaWVudC1i/YWNrZ3JvdW5kXzY0/ODE2NC02NTA5Lmpw/Zz9zZW10PWFpc19p/bmNvbWluZyZ3PTc0/MCZxPTgw);
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+    transform: translate(-50%,-50%) scale(0) rotate(-60deg);
+  transition: all cubic-bezier(.65,1,.77,1.44) 0.4s;
+}
+
+.card button i{
+    font-size: 20px;
+}
+
+.heart{
+    display: flex;
+    gap: 8px;
+}
+.heart i{
+   font-size: 20px;
+    cursor: pointer;
+    color: white;
+    /* border: none;
+    outline: none; */
+   
+}
+.haert i:focus{
+    outline: none;
+}
